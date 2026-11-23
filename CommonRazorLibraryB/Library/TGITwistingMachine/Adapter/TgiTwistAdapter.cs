@@ -10,7 +10,7 @@ using CommonRazorLibraryB.Library.TGITwistingMachine.Package;
 namespace CommonRazorLibraryB.Library.TGITwistingMachine.Adapter
 {
 
-    public enum ETgiTwistSupplier { TgiTwist1 }
+    public enum ETgiTwistSupplier { TgiTwist1, TgiTwist2, TgiTwist3, TgiTwist4, TgiTwist5 }
 
     public class TgiTwistAdapter : AdapterBase<TgiTwistConfig, ETgiTwistSupplier, ITgiTwistAdapter<TgiTwistPackage>>
     {
@@ -32,6 +32,22 @@ namespace CommonRazorLibraryB.Library.TGITwistingMachine.Adapter
                 {
                     case ETgiTwistSupplier.TgiTwist1:
                         table.Add(supplier, new AdapterTgiTwistingMachine1());
+                        break;
+
+                    case ETgiTwistSupplier.TgiTwist2:
+                        table.Add(supplier, new AdapterTgiTwistingMachine2());
+                        break;
+
+                    case ETgiTwistSupplier.TgiTwist3:
+                        table.Add(supplier, new AdapterTgiTwistingMachine3());
+                        break;
+
+                    case ETgiTwistSupplier.TgiTwist4:
+                        table.Add(supplier, new AdapterTgiTwistingMachine4());
+                        break;
+
+                    case ETgiTwistSupplier.TgiTwist5:
+                        table.Add(supplier, new AdapterTgiTwistingMachine5());
                         break;
                 }
             }
